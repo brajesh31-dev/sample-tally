@@ -50,6 +50,12 @@ The pure model validates its fixed bounds, enumerates combinations and computes 
 
 The official [India NSO STATATHON 2026 problem announcement](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2273660&lang=1&reg=3) describes a challenge around statistical preparation, estimation and reporting. That broad topic inspired this independent finite-token teaching exercise. [Statistics Canada's data-literacy competencies](https://www.statcan.gc.ca/en/wtc/data-literacy/compentencies) provide general context for exploring and interpreting summary statistics and frequency tables. No official survey data, personal records, event submissions, challenge entrant code or AI model are used. There is no affiliation, participation, endorsement or claim of satisfying the original challenge criteria. See [provenance](docs/PROVENANCE.md) for specific boundaries.
 
+## Verified deployment evidence
+
+The source preview at [Sample Tally on GitHub Pages](https://brajesh31-dev.github.io/sample-tally/) was checked directly. The corrected readable-source commit [07a0bcd](https://github.com/brajesh31-dev/sample-tally/commit/07a0bcdafb26c16eefe8463e534367ab39fae9f7) passed [Pages / functional verification](https://github.com/brajesh31-dev/sample-tally/actions/runs/52296477596) and [CodeQL](https://github.com/brajesh31-dev/sample-tally/actions/runs/52296477514). Ten initial live resource checks matched the expected bytes; an unknown route returned HTTP 404.
+
+A live interaction check observed 495 unrestricted combinations and 225 balanced combinations at size four. In both designs the expected toy mean was 5.500 and mean bias 0.000; displayed standard deviation was 1.343 and 0.428 respectively. The balanced design rejected a third Tray A token, and the first deterministic complete sample had four tokens (two from each tray), mean 4.500 and signed difference −1.000. These are observations of the fictional application, not survey results. See [testing evidence and source-format correction](docs/TESTING.md#verified-hosted-and-live-evidence) for details.
+
 ## Documentation
 
 - [Model, exact distribution and worked examples](docs/MODEL.md)
