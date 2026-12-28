@@ -1,0 +1,10 @@
+name: Model or documentation correction
+description: Suggest an exact toy distribution or explanation correction.
+body:
+  - type: textarea
+    id: concern
+    attributes:
+      label: Concern and independent expected value
+      description: Synthetic token values only.
+    validations:
+      required: true
