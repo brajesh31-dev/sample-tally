@@ -1,0 +1,16 @@
+name: Functional issue
+description: Report a reproducible fictional sampling interaction problem.
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Toy scenario, design, size and token positions
+      description: No real survey data or personal records.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed result
+    validations:
+      required: true
