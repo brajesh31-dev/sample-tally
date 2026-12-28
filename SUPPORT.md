@@ -1,0 +1,3 @@
+# Support
+
+Report reproducible problems with the fictional scenario, design, complete sample size, selected position IDs, expected and actual means/counts and steps. For responsive issues include browser version, viewport and motion preference. Do not provide real survey records, personal information, private data or credentials. Read [model](docs/MODEL.md) for probability and variance definitions and [testing](docs/TESTING.md) for selection or retry issues. Security concerns should follow [security guidance](SECURITY.md). This preview provides no statistical advisory service or support guarantee.
